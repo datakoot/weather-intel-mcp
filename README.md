@@ -1,5 +1,7 @@
 # Weather & Geo Intel MCP — by Datakoot
 
+[![datakoot/weather-intel-mcp MCP server](https://glama.ai/mcp/servers/datakoot/weather-intel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/datakoot/weather-intel-mcp)
+
 US weather, hazards and geospatial data for AI agents — as MCP tools your agent can call mid-task for forecasts, alerts, earthquakes and elevation. All from keyless US-government feeds. No API keys.
 
 ## Tools
