@@ -3,7 +3,24 @@
   "name": "com.datakoot/us-weather-forecast-alerts",
   "title": "Weather & Geo Intel MCP",
   "description": "US weather & geo for AI agents: forecasts, alerts, earthquakes, elevation, geocoding. No keys.",
-  "version": "2.1.0",
+  "websiteUrl": "https://datakoot.com/weather-geo",
+  "icons": [
+    {
+      "src": "https://datakoot.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://datakoot.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "2.1.1",
   "repository": {
     "url": "https://github.com/datakoot/weather-intel-mcp",
     "source": "github"
